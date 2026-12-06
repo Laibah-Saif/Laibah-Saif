@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Animated banner for Laiba Saif, IT Student and Aspiring Software and Web Developer, featuring Python, C, C++, JavaScript, HTML5, CSS3, and Git and GitHub">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111827"/><stop offset=".52" stop-color="#172554"/><stop offset="1" stop-color="#102f36"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60a5fa"/><stop offset=".52" stop-color="#a78bfa"/><stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="1080" cy="42" r="120" fill="#60a5fa" opacity=".08"><animate attributeName="r" values="105;130;105" dur="7s" repeatCount="indefinite"/></circle>
+  <circle cx="1010" cy="330" r="150" fill="#2dd4bf" opacity=".07"><animate attributeName="r" values="140;165;140" dur="8s" repeatCount="indefinite"/></circle>
+  <path d="M0 310 C260 270 420 350 650 300 S1000 280 1200 320" fill="none" stroke="url(#accent)" stroke-width="2" opacity=".55"/>
+  <text x="64" y="105" fill="#f8fafc" font-family="system-ui,-apple-system,Segoe UI, sans-serif" font-size="54" font-weight="750" letter-spacing="1">LAIBA SAIF</text>
+  <text x="67" y="151" fill="#67e8f9" font-family="system-ui,-apple-system,Segoe UI, sans-serif" font-size="22" font-weight="650" letter-spacing="1.2">IT STUDENT  |  ASPIRING SOFTWARE &amp; WEB DEVELOPER</text>
+  <rect x="66" y="177" width="260" height="4" rx="2" fill="url(#accent)"><animate attributeName="width" values="220;390;220" dur="5s" repeatCount="indefinite"/></rect>
+  <text x="67" y="215" fill="#cbd5e1" font-family="system-ui,-apple-system,Segoe UI, sans-serif" font-size="17">Turning logic into code and ideas into clean web experiences.</text>
+  <g font-family="system-ui,-apple-system,Segoe UI, sans-serif" font-size="14" font-weight="650" text-anchor="middle">
+    <g transform="translate(66 260)"><rect width="112" height="42" rx="12" fill="#1e3a8a" stroke="#60a5fa"/><text x="56" y="27" fill="#dbeafe">Python</text></g>
+    <g transform="translate(190 260)"><rect width="76" height="42" rx="12" fill="#1e3a8a" stroke="#60a5fa"/><text x="38" y="27" fill="#dbeafe">C</text></g>
+    <g transform="translate(278 260)"><rect width="82" height="42" rx="12" fill="#312e81" stroke="#a78bfa"/><text x="41" y="27" fill="#ede9fe">C++</text></g>
+    <g transform="translate(372 260)"><rect width="132" height="42" rx="12" fill="#312e81" stroke="#a78bfa"/><text x="66" y="27" fill="#ede9fe">JavaScript</text></g>
+    <g transform="translate(516 260)"><rect width="104" height="42" rx="12" fill="#134e4a" stroke="#2dd4bf"/><text x="52" y="27" fill="#ccfbf1">HTML5</text></g>
+    <g transform="translate(632 260)"><rect width="94" height="42" rx="12" fill="#134e4a" stroke="#2dd4bf"/><text x="47" y="27" fill="#ccfbf1">CSS3</text></g>
+    <g transform="translate(738 260)"><rect width="145" height="42" rx="12" fill="#243047" stroke="#94a3b8"/><text x="72.5" y="27" fill="#e2e8f0">Git &amp; GitHub</text></g>
+  </g>
+  <circle cx="1120" cy="270" r="5" fill="#2dd4bf" filter="url(#glow)"><animate attributeName="opacity" values=".25;1;.25" dur="2.2s" repeatCount="indefinite"/></circle>
+</svg>

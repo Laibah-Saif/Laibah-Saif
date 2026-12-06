@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Laiba Saif — IT Student and Aspiring Software and Web Developer" width="100%">
+<img src="banner.svg" alt="Laiba Saif — IT Student and Aspiring Software and Web Developer" width="100%">
 
 ### Information Technology student interested in building practical solutions through code.
 
@@ -10,25 +10,25 @@ I’m strengthening my foundation in programming and front-end web development t
 
 </div>
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="divider.svg" alt="" width="100%">
 
-<img src="assets/section-about.svg" alt="About Me" width="100%">
+<img src="section-about.svg" alt="About Me" width="100%">
 
 I’m an Information Technology undergraduate passionate about building practical solutions through code. I’m currently sharpening my foundation in **Python, C, C++, JavaScript, and front-end web technologies**. I enjoy problem-solving, writing clean HTML and CSS, and using Git and GitHub for version control.
 
 I’m interested in opportunities to learn, contribute, and grow in **software development, web development, or IT support**.
 
-<img src="assets/highlights.svg" alt="Profile highlights: four programming languages, two web technologies, two version control tools, and three spoken languages" width="100%">
+<img src="highlights.svg" alt="Profile highlights: four programming languages, two web technologies, two version control tools, and three spoken languages" width="100%">
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="divider.svg" alt="" width="100%">
 
-<img src="assets/section-timeline.svg" alt="Career Timeline" width="100%">
+<img src="section-timeline.svg" alt="Career Timeline" width="100%">
 
-<img src="assets/timeline.svg" alt="Education and training timeline: FSc Pre-Medical 2020 to 2022; BS Information Technology 2023 to 2027 expected; NAVTTC Computer Operator Training 2023" width="100%">
+<img src="timeline.svg" alt="Education and training timeline: FSc Pre-Medical 2020 to 2022; BS Information Technology 2023 to 2027 expected; NAVTTC Computer Operator Training 2023" width="100%">
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="divider.svg" alt="" width="100%">
 
-<img src="assets/section-tech.svg" alt="Tech Stack" width="100%">
+<img src="section-tech.svg" alt="Tech Stack" width="100%">
 
 **Backend & Programming**
 
@@ -49,9 +49,9 @@ I’m interested in opportunities to learn, contribute, and grow in **software d
 
 *Python is actively being learned; JavaScript is at beginner level.*
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="divider.svg" alt="" width="100%">
 
-<img src="assets/section-competencies.svg" alt="Core Competencies" width="100%">
+<img src="section-competencies.svg" alt="Core Competencies" width="100%">
 
 | Area | Knowledge and skills |
 |---|---|
@@ -60,9 +60,9 @@ I’m interested in opportunities to learn, contribute, and grow in **software d
 | Office & productivity | MS Word, Excel, PowerPoint; computer operations and fast typing |
 | Spoken languages | English (Bilingual), Urdu (Native), Punjabi (Native) |
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="divider.svg" alt="" width="100%">
 
-<img src="assets/section-education.svg" alt="Education and Certifications" width="100%">
+<img src="section-education.svg" alt="Education and Certifications" width="100%">
 
 - **BS Information Technology (BSIT)** — Govt. Graduate College, Arifwala  
   2023–2027 (Expected) · Currently enrolled
@@ -71,9 +71,9 @@ I’m interested in opportunities to learn, contribute, and grow in **software d
 - **FSc Pre-Medical** — Punjab College, Arifwala  
   2020–2022
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="divider.svg" alt="" width="100%">
 
-<img src="assets/section-stats.svg" alt="GitHub Stats" width="100%">
+<img src="section-stats.svg" alt="GitHub Stats" width="100%">
 
 <div align="center">
 
@@ -83,9 +83,9 @@ I’m interested in opportunities to learn, contribute, and grow in **software d
 
 </div>
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="divider.svg" alt="" width="100%">
 
-<img src="assets/section-connect.svg" alt="Let's Connect" width="100%">
+<img src="section-connect.svg" alt="Let's Connect" width="100%">
 
 I’m open to learning opportunities, internships, and collaborative coding experiences in software development, web development, and IT support.
 
